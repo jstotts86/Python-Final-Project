@@ -1,0 +1,17 @@
+[
+    {
+        "student_id": "S101",
+        "name": "Alice",
+        "gpa": 3.8
+    },
+    {
+        "student_id": "S102",
+        "name": "Bob",
+        "gpa": 3.5
+    },
+    {
+        "student_id": "S103",
+        "name": "Charlie",
+        "gpa": 3.9
+    }
+]
